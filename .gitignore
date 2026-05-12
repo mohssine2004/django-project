@@ -1,0 +1,32 @@
+# Environnement virtuel
+venv/
+env/
+.env
+
+# Configuration sensible
+config/settings.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Migrations (optionnel - certains les incluent)
+# produits/migrations/
+
+# Django
+*.log
+db.sqlite3
+media/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# PyCharm
+.idea/
